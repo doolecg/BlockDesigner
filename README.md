@@ -22,6 +22,10 @@ BlockDesigner is a desktop app for planning Minecraft structures outside the gam
 
 **Contents:** [Download](#download-and-install) · [Features](#features) · [Controls](#controls-and-keybinds) · [Plugins](#plugins) · [Building from source](#building-from-source) · [Project layout](#project-layout)
 
+<p align="center">
+  <img src="docs/images/promo/01-hero.png" alt="A watchtower build in BlockDesigner" width="860">
+</p>
+
 ## Download and install
 
 Get the latest version from the [releases page](https://github.com/doolecg/BlockDesigner/releases/latest). There are two downloads:
@@ -39,6 +43,10 @@ Both include their own Java runtime, so there is nothing else to install.
 - **First launch:** pick the Minecraft version whose textures and models to use. You can also pick a modded instance (Prism, CurseForge, Modrinth or the official launcher) so modded blocks, such as Create's, render too.
 
 ## Features
+
+<p align="center">
+  <img src="docs/images/promo/02-editor.png" alt="The editor: layers, the block palette and the 3D view" width="760">
+</p>
 
 ### Build like in Minecraft
 
@@ -67,11 +75,19 @@ Both include their own Java runtime, so there is nothing else to install.
   <img src="docs/images/replace-by-type.png" alt="Select or replace by type" width="330">
 </p>
 
+<p align="center">
+  <img src="docs/images/promo/03-brushes.png" alt="Brush mode: drag to paint, right-drag to smooth" width="760">
+</p>
+
 ### Layers
 
 - Every schematic, imported or new, is a layer: show / hide, lock, ghost, rename, reorder, duplicate and merge.
 - Move layers with the wheel, the arrow keys or the Move gizmo, and turn them in quarter turns.
 - The slice view steps through Y levels.
+
+<p align="center">
+  <img src="docs/images/promo/05-layers.png" alt="The view sliced at Y 73" width="760">
+</p>
 
 ### Reference images
 
@@ -99,6 +115,14 @@ is built in now.
 - **Export window (Ctrl+E):** a card per format showing what will be exported (layers, blocks, size, block types). It saves straight into a detected instance's `schematics` or `config/worldedit/schematics` folder and remembers your choices.
 - **Worldgen data packs (Ctrl+Shift+E):** make a build generate in new chunks, as a single structure (with random variants) or **village-style** with jigsaw pieces: mark layers as the centre, streets or buildings, and BlockDesigner adds the jigsaw blocks and can generate streets. Built-in and saved presets set placement, biomes and blending, and containers can get loot tables. Save the pack as a zip or install it straight into a world, then test with `/place structure <namespace>:<name>`.
 
+<p align="center">
+  <img src="docs/images/promo/06-export.png" alt="Export to Litematica and WorldEdit" width="760">
+</p>
+
+<p align="center">
+  <img src="docs/images/promo/07-worldgen.png" alt="Worldgen data pack export" width="760">
+</p>
+
 ### Camera, look and feel
 
 - Orbit and pan like Blender, a view cube, perspective or orthographic, numpad views, and creative flight with momentum.
@@ -109,6 +133,10 @@ is built in now.
 
 <p align="center">
   <img src="docs/images/viewport-brush-symmetry.png" alt="Viewport settings, brush and symmetry panels" width="760">
+</p>
+
+<p align="center">
+  <img src="docs/images/promo/08-themes.png" alt="The six themes" width="760">
 </p>
 
 ## Controls and keybinds
@@ -309,6 +337,14 @@ plugin, BlockDesigner no longer loads it (it renames the jar to end in `.retired
 settings, its key and the pictures in your projects.
 
 To write one, see **[PLUGINS.md](PLUGINS.md)** (guide), [docs/plugin-api-reference.md](docs/plugin-api-reference.md) (every API type) and the plugin repositories above. The smallest template to copy is [`examples/hello-plugin`](examples/hello-plugin); it and [`examples/palette-tools`](examples/palette-tools) stay in this repository because BlockDesigner's own tests load them. The [plugin developer wiki](docs/wiki/Home.md) covers project setup, the manifest, loading, automatic updates, releasing and testing.
+
+<p align="center">
+  <img src="docs/images/promo/09-plugins.png" alt="Weathering, Gradient and Palette swap, from the Palette Tools plugin" width="760">
+</p>
+
+<p align="center">
+  <img src="docs/images/promo/10-blockcompanion.png" alt="The materials list, following what's placed in the game through BlockCompanion" width="760">
+</p>
 
 ## Building from source
 
